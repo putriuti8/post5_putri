@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna utama aplikasi -->
+    <color name="colorPrimary">#FF4081</color>        <!-- pink cerah -->
+    <color name="colorPrimaryDark">#C60055</color>    <!-- pink tua -->
+    <color name="colorAccent">#03A9F4</color>         <!-- biru muda -->
+
+    <!-- Warna untuk tombol -->
+    <color name="teal_700">#00796B</color>
+    <color name="button_background">#FF80AB</color>
+    <color name="button_text">#FFFFFF</color>
+
+    <!-- Warna latar dan teks -->
+    <color name="background_light">#FAFAFA</color>
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#757575</color>
+
+    <!-- Warna border story -->
+    <color name="story_border_start">#FF6F61</color>  <!-- oranye kemerahan -->
+    <color name="story_border_end">#D500F9</color>    <!-- ungu neon -->
+
+    <!-- Warna abu-abu umum -->
+    <color name="gray_light">#E0E0E0</color>
+    <color name="gray_medium">#BDBDBD</color>
+    <color name="gray_dark">#616161</color>
+
+    <!-- Default white / black -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>
